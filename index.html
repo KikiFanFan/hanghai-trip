@@ -479,6 +479,25 @@ footer{letter-spacing:.2em;font-weight:300}
 .lock-form input{flex:1;min-width:0;border:1px solid var(--edge);border-radius:var(--r-md);background:var(--paper);color:var(--ink);padding:10px 14px;font-size:1.15rem;font-family:var(--mono);letter-spacing:.12em;text-align:center}
 .lock-form button{border:0;border-radius:var(--r-md);background:var(--blue);color:var(--on-blue);padding:0 18px;font-size:1rem;letter-spacing:.08em;cursor:pointer;white-space:nowrap}
 .lock-err{color:#b9382c;font-size:.88rem;text-align:center;min-height:1.2em}
+.gallery{display:grid;grid-template-columns:1fr;gap:12px}
+.gcard{text-align:left;padding:12px;display:flex;flex-direction:column;gap:8px;cursor:pointer;width:100%;transition:transform .15s}
+.gcard:active{transform:scale(.99)}
+.ghead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gttl{font-size:1rem;color:var(--ink)}
+.gcard img{width:100%;height:auto;border-radius:var(--r-sm);border:1px solid var(--edge);display:block;background:#fff}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(16,20,24,.94);color:#f5f2ec;display:flex;flex-direction:column;padding:env(safe-area-inset-top,12px) 12px env(safe-area-inset-bottom,12px)}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 4px;flex:none}
+.lb-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.lb-meta .pill{background:rgba(255,255,255,.16);color:#fff}
+.lb-meta strong{font-weight:400;font-size:.98rem}
+.lb-idx{font-size:.82rem;color:#c7cfd6}
+.lb-btns{display:flex;gap:6px;flex:none}
+.lb-btns .btn,.lb-nav .btn{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.25)}
+.lb-stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px;background:#fff;cursor:zoom-in}
+.lb-stage.zoomed{display:block;overflow:auto;-webkit-overflow-scrolling:touch}
+.lb-stage.zoomed img{max-width:none;max-height:none;width:190%;height:auto;cursor:zoom-out}
+.lb-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 4px 4px;flex:none}
 </style>
 </head>
 <body>
